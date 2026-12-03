@@ -6,8 +6,9 @@ const fr = (x, d = 0) => x.toLocaleString('fr-FR', {minimumFractionDigits: d, ma
 const slug = n => n.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, '-');
 const team = [
   {n: 'Rayen Lamouchi', bio: 'Systèmes embarqués et robotique : STM32 sous FreeRTOS, bus CAN, Linux embarqué, ROS 2 et IA embarquée.',
-   gh: 'https://github.com/Rlamouchi', li: 'https://linkedin.com/in/lamouchi-rayen-24225a400'},
-  {n: 'Sinda Ben Othmen'},
+  li: 'https://linkedin.com/in/lamouchi-rayen-24225a400'},
+  {n: 'Sinda Ben Othmen', bio: 'Electrical Engineering Student| Automation & Industrial IT | Embedded Systems.', 
+  li: 'https://www.linkedin.com/in/sinda-ben-othmane/'},
   {n: 'Lilia Lazhari'},
   {n: 'Mohamed Anes Chelbi'},
   {n: 'Nourhene Ghodhbene'}
