@@ -7,9 +7,10 @@ const slug = n => n.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase
 const team = [
   {n: 'Rayen Lamouchi', bio: 'Systèmes embarqués et robotique : STM32 sous FreeRTOS, bus CAN, Linux embarqué, ROS 2 et IA embarquée.',
   li: 'https://linkedin.com/in/lamouchi-rayen-24225a400'},
-  {n: 'Sinda Ben Othmen', bio: 'Electrical Engineering Student| Automation & Industrial IT | Embedded Systems.', 
+  {n: 'Sinda Ben Othmen', bio: 'IA embarquée, logiciel et systèmes embarqués : STM32, Raspberry Pi, ROS, Edge Impulse et vision par ordinateur.', 
   li: 'https://www.linkedin.com/in/sinda-ben-othmane/'},
-  {n: 'Lilia Lazhari'},
+  {n: 'Lilia Lazhari', bio: 'Systèmes embarqués, IoT et IA : STM32, ESP32, bus CAN, NVIDIA Jetson Nano et vision par ordinateur.',
+  li:'https://www.linkedin.com/in/lilia-lazhari/' },
   {n: 'Mohamed Anes Chelbi'},
   {n: 'Nourhene Ghodhbene'}
 ];
